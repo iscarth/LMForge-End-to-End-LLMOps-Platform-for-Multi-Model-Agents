@@ -124,6 +124,7 @@ OPENAI_API_KEY=sk-xxx
   WTF_CSRF_ENABLED=True
   WTF_CSRF_SECRET_KEY=your_csrf_secret
   ```
+- For public deployments, HTTPS should be enabled at the reverse proxy layer (e.g., Nginx) to ensure that all external traffic to the Web UI and API is encrypted, rather than exposing HTTP services directly.
 
 ## 📊 System Architecture
 <img width="1887" height="944" alt="image" src="https://github.com/user-attachments/assets/2d6d9518-9157-4fca-97f9-c4ad12c08de9" />
